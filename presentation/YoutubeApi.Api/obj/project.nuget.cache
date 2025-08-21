@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "nW/GimBIT0M=",
+  "success": true,
+  "projectFilePath": "/Users/talhaburaksimsek/RiderProjects/YoutubeApiSln/presentation/YoutubeApi.Api/YoutubeApi.Api.csproj",
+  "expectedPackageFiles": [
+    "/Users/talhaburaksimsek/.nuget/packages/microsoft.aspnetcore.openapi/9.0.0/microsoft.aspnetcore.openapi.9.0.0.nupkg.sha512",
+    "/Users/talhaburaksimsek/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

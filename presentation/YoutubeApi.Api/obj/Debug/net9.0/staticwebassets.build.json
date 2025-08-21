@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "akmkhHmTceSHbRqyYPH3rK6cENwuNEgIaNVAYkRd+Cw=",
+  "Source": "YoutubeApi.Api",
+  "BasePath": "_content/YoutubeApi.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
